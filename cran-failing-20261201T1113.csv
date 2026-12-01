@@ -1,0 +1,9 @@
+Package,Flavor,Version,R_version,OS,architecture,other,version,revision,Date
+aroma.core,r-devel-linux-x86_64-debian-gcc,3.3.2,devel,linux,x86_64,debian-gcc,NA,r91005,2026-12-01 11:13:00.315839
+chicane,r-devel-linux-x86_64-debian-gcc,0.1.8,devel,linux,x86_64,debian-gcc,NA,r91005,2026-12-01 11:13:00.315839
+coat,r-devel-linux-x86_64-debian-gcc,0.2.2,devel,linux,x86_64,debian-gcc,NA,r91005,2026-12-01 11:13:00.315839
+IDSL.CSA,r-devel-linux-x86_64-debian-gcc,1.2,devel,linux,x86_64,debian-gcc,NA,r91005,2026-12-01 11:13:00.315839
+laOpenData,r-devel-linux-x86_64-debian-gcc,0.1.1,devel,linux,x86_64,debian-gcc,NA,r91005,2026-12-01 11:13:00.315839
+nmarank,r-devel-linux-x86_64-debian-gcc,0.3-0.1,devel,linux,x86_64,debian-gcc,NA,r91005,2026-12-01 11:13:00.315839
+ouladFormat,r-devel-linux-x86_64-debian-gcc,1.2.2,devel,linux,x86_64,debian-gcc,NA,r91005,2026-12-01 11:13:00.315839
+rhymer,r-devel-linux-x86_64-debian-gcc,1.2.4,devel,linux,x86_64,debian-gcc,NA,r91005,2026-12-01 11:13:00.315839
