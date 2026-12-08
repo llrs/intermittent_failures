@@ -1,0 +1,10 @@
+Package,Flavor,Version,R_version,OS,architecture,other,version,revision,Date
+NEArender,r-devel-linux-x86_64-fedora-clang,2.0,devel,linux,x86_64,fedora-clang,NA,r91029,2026-12-08 07:53:17.431267
+permimp,r-devel-linux-x86_64-fedora-clang,1.1-0,devel,linux,x86_64,fedora-clang,NA,r91029,2026-12-08 07:53:17.431267
+redistverse,r-devel-linux-x86_64-fedora-clang,0.1.2,devel,linux,x86_64,fedora-clang,NA,r91029,2026-12-08 07:53:17.431267
+nycOpenData,r-oldrel-windows-x86_64,0.2.3,oldrel,windows,x86_64,,4.5.3,NA,2026-12-08 07:53:17.431267
+SurfaceMesh,r-oldrel-windows-x86_64,0.1.2,oldrel,windows,x86_64,,4.5.3,NA,2026-12-08 07:53:17.431267
+nycOpenData,r-release-linux-x86_64,0.2.3,release,linux,x86_64,,4.6.2,NA,2026-12-08 07:53:17.431267
+SurfaceMesh,r-release-linux-x86_64,0.1.2,release,linux,x86_64,,4.6.2,NA,2026-12-08 07:53:17.431267
+nycOpenData,r-release-windows-x86_64,0.2.3,release,windows,x86_64,,4.6.2,NA,2026-12-08 07:53:17.431267
+SurfaceMesh,r-release-windows-x86_64,0.1.2,release,windows,x86_64,,4.6.2,NA,2026-12-08 07:53:17.431267
