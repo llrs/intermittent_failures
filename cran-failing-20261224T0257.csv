@@ -1,0 +1,4 @@
+Package,Flavor,Version,R_version,OS,architecture,other,version,revision,Date
+bspm,r-devel-linux-x86_64-fedora-gcc,0.6.0,devel,linux,x86_64,fedora-gcc,NA,r91120,2026-12-24 02:57:00.27568
+coop,r-devel-linux-x86_64-fedora-gcc,0.6-3,devel,linux,x86_64,fedora-gcc,NA,r91120,2026-12-24 02:57:00.27568
+Rglpk,r-devel-linux-x86_64-fedora-gcc,0.6-5.1,devel,linux,x86_64,fedora-gcc,NA,r91120,2026-12-24 02:57:00.27568
